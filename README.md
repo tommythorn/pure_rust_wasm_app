@@ -3,7 +3,12 @@
 [[I wanted this very example, but found only guides etc. either out of
 date or somewhat lacking.  It took only a handful of iterations with
 Claude.ai to arrive at this and I only had to tweak a few very minor
-things and add a Makefile to capture this.  --Tommy Thorn, 20250928]]
+things and add a Makefile to capture this.
+
+Try out the end result:
+https://tommythorn.github.io/pure_rust_wasm_app/bootstrap_html.html
+
+--Tommy Thorn, 20250928]]
 
 A fully functional web application written entirely in Rust and compiled to WebAssembly (WASM). This project demonstrates how to build modern, interactive web applications without writing a single line of JavaScript or CSS files.
 
